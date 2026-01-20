@@ -14,4 +14,4 @@ The correct syntax for the command is the following:
 Once the command is performed successfully, the sanction is stored into the player's sanction history as a `TEMPBAN` sanction.
 
 # Changelogs
-- v1.0.0: Added /tempban
+- v1.0.0: Added `/tempban`
