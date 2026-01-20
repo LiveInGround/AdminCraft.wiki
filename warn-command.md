@@ -2,6 +2,7 @@ The `/warn` command is used to show a warning to a player without affecting his 
 
 # Syntax
 The correct syntax for the command is the following:
+
 `/warn <player> <(reason)>`
 
 ## Arguments
