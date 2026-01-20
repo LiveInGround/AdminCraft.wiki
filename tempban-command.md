@@ -11,4 +11,4 @@ The correct syntax for the command is the following:
 - <(reason)> (facultative): the reason of the ban, can contains spaces.
 
 # History
-Once the command is performed successfully, the sanction is stored into the player's sanction history as a `TEMP_BAN` sanction.
+Once the command is performed successfully, the sanction is stored into the player's sanction history as a `TEMPBAN` sanction.
