@@ -11,3 +11,6 @@ The correct syntax for the command is the following:
 
 # History
 Once the command is performed successfully, the warning is stored into the player's sanction history as a `WARN` sanction.
+
+# Changelogs 
+- v1.0.0: Added `/warn`
